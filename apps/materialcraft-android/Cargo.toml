@@ -39,6 +39,7 @@ extract_native_libs = true
 
 [package.metadata.android.application.activity]
 config_changes = "orientation|keyboardHidden|screenSize|smallestScreenSize|screenLayout|density|uiMode|fontScale|keyboard|navigation|touchscreen"
+resizeable_activity = true
 
 [[package.metadata.android.uses_feature]]
 name = "android.hardware.vulkan.level"
