@@ -87,7 +87,7 @@ pub fn android_main(app: winit::platform::android::activity::AndroidApp) {
         options,
         Box::new(|cc| {
             let session = materialcraft_engine::new_session();
-            let mut app = MaterialCraftApp::new(cc, session, None);
+            let mut app = MaterialCraftApp::new(cc, session, Default::default());
             app.build_version = env!("CARGO_PKG_VERSION").to_owned();
             app.set_startup_update_check(false);
 
