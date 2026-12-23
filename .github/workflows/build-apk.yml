@@ -44,6 +44,12 @@ jobs:
         run: |
           git clone --depth 1 https://github.com/storytold/materialcraft.git upstream
           cp -r port/apps/materialcraft-android upstream/apps/
+          python3 -c '
+          p = "upstream/Cargo.toml"
+          s = open(p).read()
+          s = s.replace("\"apps/materialcraft\",", "\"apps/materialcraft\", \"apps/materialcraft-android\",", 1)
+          open(p, "w").write(s)
+          '
 
       - name: Build signed APK
         run: |
